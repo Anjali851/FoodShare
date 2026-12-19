@@ -143,23 +143,6 @@ The seed script creates these local demo accounts. Password for all accounts: `t
 
 These credentials are for local demonstration only.
 
-## API Overview
-
-| Method | Route | Access |
-|---|---|---|
-| `GET` | `/api/health` | Public (API & MongoDB health) |
-| `POST` | `/api/auth/login` | Public (issues JWT) |
-| `GET` | `/api/auth/me` | Authenticated user |
-| `GET` / `POST` / `PUT` / `PATCH` / `DELETE` | `/api/users` | Admin only |
-| `GET` | `/api/food-items` | Public (supports `status`, `category`, `search`) |
-| `POST` | `/api/food-items` | Restaurant only (multipart or JSON) |
-| `PATCH` | `/api/food-items/:id` | Owning Restaurant |
-| `PATCH` | `/api/food-items/:id/quantity` | Owning Restaurant |
-| `DELETE` | `/api/food-items/:id` | Admin or Owning Restaurant |
-| `POST` | `/api/food-items/:id/request` | NGO only |
-| `DELETE` | `/api/food-items/:id/requests/:requestId` | Owning NGO (pending requests) |
-| `PATCH` | `/api/food-items/:id/requests/:requestId` | Owning Restaurant (approve/reject) |
-
 ## Testing
 
 Run the following commands from the project root:
