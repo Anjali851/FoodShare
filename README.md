@@ -168,6 +168,9 @@ The backend tests use in-memory Mongoose model stubs so the test suite can run w
 ### Login Page (Hyderabad Food Showcase)
 ![FoodShare login page](screenshots/login.png)
 
+### Mobile Login Page
+![FoodShare mobile login page](screenshots/mobile_login.png)
+
 ### Restaurant Dashboard (Add Listing with Photo & Expiry)
 ![Restaurant dashboard](screenshots/restaurant_dashboard.png)
 
