@@ -197,15 +197,18 @@ The backend tests use in-memory Mongoose model stubs so the test suite can run w
 
 ## Code0 Usage and AI-Assisted Development
 
-The **Code0 VS Code extension** was used to support application development and code review.
+## Code0 Usage and AI-Assisted Development
 
-| Activity | Request made to Code0 | Guidance received |
-|---|---|---|
-| **1. Project architecture** | “Review the project structure and suggest a maintainable separation between Express routes, Mongoose models, middleware, React pages, components, and API services.” | Identified the relevant project boundaries and suggested a structured organization for the frontend and backend. |
-| **2. Authentication planning** | “Check the authentication flow and identify missing JWT verification or protected-route requirements.” | Reviewed JWT authentication needs and highlighted the importance of server-side authentication and role checks. |
-| **3. Role and ownership checks** | “Review the Admin, Restaurant, and NGO workflows and identify missing authorization or ownership restrictions.” | Helped identify role checks and ownership restrictions for listings and food requests. |
-| **4. Quantity and request handling** | “Review quantity validation, request statuses, approval/rejection, cancellation, and possible quantity allocation issues.” | Suggested validation and request-status safeguards and identified the need to avoid over-allocation. |
-| **5. Documentation and scope** | “Help organize the README and application scope, including setup, features, screenshots, limitations, and photo-upload planning.” | Assisted with README structure, MVP scope, and documentation planning. |
+The **Code0 VS Code extension** was used to support application development, code understanding, debugging, and review.
+
+| Activity | Request made to Code0 | Guidance received | Independent verification and outcome |
+|---|---|---|---|
+| **1. Project architecture** | "Review the project structure and suggest a maintainable separation between Express routes, Mongoose models, middleware, React pages, components, and API services." | Identified relevant project boundaries and suggested a structured organization for the frontend and backend. | Reviewed the project structure and verified that the frontend and backend responsibilities were appropriately separated. |
+| **2. Authentication planning** | "Check the authentication flow and identify missing JWT verification or protected-route requirements." | Reviewed JWT authentication needs and highlighted the importance of server-side authentication and role checks. | Verified JWT creation and verification, authentication middleware, and protected-route behavior through implementation review and testing. |
+| **3. Role and ownership checks** | "Review the Admin, Restaurant, and NGO workflows and identify missing authorization or ownership restrictions." | Helped identify role checks and ownership restrictions for listings and food requests. | Checked role-based access and ownership restrictions for relevant operations and verified unauthorized access was rejected. |
+| **4. Quantity and request handling** | "Review quantity validation, request statuses, approval/rejection, cancellation, and possible quantity allocation issues." | Suggested validation and request-status safeguards and identified the need to avoid over-allocation. | Tested request status transitions, quantity validation, and approval scenarios to verify that food quantities were handled correctly. |
+| **5. Documentation and scope** | "Help organize the README and application scope, including setup, features, screenshots, limitations, and photo-upload planning." | Assisted with README structure, MVP scope, and documentation planning. | Reviewed the final README against the implemented features and verified the setup instructions and documented limitations. |
+
 
 Code0's suggestions were reviewed against the final project code. The implementation and test results were verified independently.
 
